@@ -38,5 +38,13 @@ h1 {
   padding: 2rem 1rem;
   color: #3b568b;
   background: #fff;
-  border-radius: 10px;
+  border-radius: 5px;
+}
+
+.btn-primary {
+  background-color: rgb(8, 51, 99);
+}
+
+.btn-sm {
+  background-color: rgb(27, 13, 11);
 }
